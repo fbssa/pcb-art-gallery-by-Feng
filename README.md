@@ -20,7 +20,7 @@
 | <img src="works/如我所书pcb/2-阿格莱雅如我所书卡片by風/阿格莱雅-正面.png" height="180" alt="阿格莱雅如我所书卡片正面预览"> | **[如我所书 · 阿格莱雅](<works/如我所书pcb/2-阿格莱雅如我所书卡片by風/README.md>)** | 如我所书系列 2 · 彩色丝印 | [工程](<works/如我所书pcb/2-阿格莱雅如我所书卡片by風/ProPrj_2-阿格莱雅如我所书卡片by風.epro2>) · [说明](<works/如我所书pcb/2-阿格莱雅如我所书卡片by風/README.md>) |
 | <img src="works/如我所书pcb/3-赛飞儿如我所书卡片by風/赛飞儿-正面.png" height="180" alt="赛飞儿如我所书卡片正面预览"> | **[如我所书 · 赛飞儿](<works/如我所书pcb/3-赛飞儿如我所书卡片by風/README.md>)** | 如我所书系列 3 · 彩色丝印 | [工程](<works/如我所书pcb/3-赛飞儿如我所书卡片by風/ProPrj_3-赛飞儿如我所书卡片by風.epro2>) · [说明](<works/如我所书pcb/3-赛飞儿如我所书卡片by風/README.md>) |
 | <img src="works/米米诺卡片/米米诺-正面.png" height="180" alt="米米诺卡片正面预览"> | **[米米诺卡片](<works/米米诺卡片/README.md>)** | 彩色丝印 | [工程](<works/米米诺卡片/ProPrj_米米诺卡片by風（彩色）.epro2>) · [说明](<works/米米诺卡片/README.md>) |
-| <img src="works/蕾米埃尔NFC卡片/蕾米埃尔卡片-正面.png" height="180" alt="蕾米埃尔NFC卡片正面预览"> | **[蕾米埃尔 NFC 卡片](<works/蕾米埃尔NFC卡片/README.md>)** | 双面 NFC 卡片 · 建议黑色阻焊、备注丝印优先 | [工程](<works/蕾米埃尔NFC卡片/ProPrj_蕾米埃尔NFC卡片by風.epro2>) · [说明](<works/蕾米埃尔NFC卡片/README.md>) |
+| <img src="works/蕾米埃尔NFC卡片/蕾米埃尔卡片-正面.png" height="180" alt="蕾米埃尔NFC卡片正面预览"> | **[蕾米埃尔 NFC 卡片](<works/蕾米埃尔NFC卡片/README.md>)** | 建议黑色阻焊、备注丝印优先 | [工程](<works/蕾米埃尔NFC卡片/ProPrj_蕾米埃尔NFC卡片by風.epro2>) · [说明](<works/蕾米埃尔NFC卡片/README.md>) |
 
 每件作品的正面大图、反面预览、作者备注与工程下载，见作品文件夹内的 README。
 
